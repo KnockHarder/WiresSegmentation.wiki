@@ -14,3 +14,9 @@
     * 在画路径时，由于先后顺序，若出现路径重合，后画的路径会覆盖原有路径，因此可能出现断裂（此为分离结果差，因此不予调节）
 * Note
   * 显示当前状态和错误信息
+
+**代码组织及思路**
+* 该仓库除master外有三个分支：tryMaskForCluster、tryLocalGrowing、tryMarkMethod
+* 其中maskForCluster和localGrowing都是基于方向性检测，markMethod则是基于方向性增强后使用路径搜索
+* 方向性检测
+  * cluster算法是将方向性和距离接近的点进行聚类
